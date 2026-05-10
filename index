@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLO AUDITING</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SOLO AUDITING</h1>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Nosotros</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Precisión, Transparencia y Confianza Financiera</h2>
+        <p>Firma profesional de auditoría y consultoría empresarial.</p>
+        <button>Consultoría en línea</button>
+    </section>
+
+    <section class="servicios">
+        <h2>Servicios</h2>
+
+        <div class="card">
+            <h3>Auditorías</h3>
+            <p>Servicios integrales de auditoría financiera.</p>
+        </div>
+
+        <div class="card">
+            <h3>Consultoría</h3>
+            <p>Asesoramiento estratégico y empresarial.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 SOLO AUDITING</p>
+        <p>Sitio ficticio creado con fines demostrativos.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
